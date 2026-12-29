@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awad Advisory | Owner's Representation and Project Health Checks</title>
+<meta name="claude:search" content="A company website for Awad Advisory, an owner's representation and project health check consultancy. Visitors read the services, a four-step health check approach, selected construction projects with photographs, the founder's background and contact details. Deep teal and gold on ivory, like a professional services firm's homepage.">
+<link rel="artifact-thumbnail" href="rs.jpg">
+<meta name="description" content="Awad Advisory: independent owner's representation and project health checks for developers, family offices and private owners. Founded by Ahmed Khalil Awad.">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta property="og:title" content="Awad Advisory">
+<meta property="og:description" content="Owner's representation and project health checks, from design to handover.">
+<meta property="og:image" content="stair.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600&display=swap">
+<style>
+:root{
+  --teal:#093A49;--teal2:#0E4A5C;--gold:#B8955A;--gold-d:#8E6E2E;
+  --ivory:#F4F1EA;--paper:#FBFAF7;--ink:#1E2326;--mute:#5C6569;--line:#E2DDD2;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 'Fira Sans',Arial,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-d)}
+h1,h2,h3{margin:0;font-weight:600;color:var(--teal);line-height:1.15}
+
+h2{font-size:clamp(30px,3.6vw,42px);letter-spacing:-.01em}
+h3{font-size:22px}
+
+/* bar */
+.bar{position:sticky;top:0;z-index:20;background:rgba(251,250,247,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--teal)}
+.brand img{width:36px}
+.brand span{font-weight:600;font-size:16px;letter-spacing:.14em;text-transform:uppercase}
+nav.links{display:flex;gap:28px}
+nav.links a{text-decoration:none;font-size:15px;font-weight:500;color:var(--mute)}
+nav.links a:hover{color:var(--teal)}
+.btn{display:inline-block;text-decoration:none;font-weight:500;font-size:16px;padding:13px 26px;border-radius:2px;transition:background .2s,color .2s}
+.btn-gold{background:var(--gold);color:var(--teal)}
+.btn-gold:hover{background:#D6B575}
+.btn-line{border:1px solid rgba(255,255,255,.5);color:#fff}
+.btn-line:hover{border-color:#fff}
+.bar .btn{padding:9px 18px;font-size:14px;background:var(--teal);color:#fff}
+.bar .btn:hover{background:var(--teal2)}
+
+/* hero */
+.hero{position:relative;color:#fff;background:#3A3B3C;overflow:hidden;min-height:640px;display:flex;align-items:center}
+.hero .photo{position:absolute;top:0;right:0;bottom:0;width:62%;background:url(stair.jpg) center 60%/cover no-repeat}
+.hero .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#3A3B3C 0%,rgba(58,59,60,.55) 30%,rgba(58,59,60,.12) 70%,rgba(58,59,60,.05) 100%)}
+.hero .wrap{position:relative;width:100%;padding-top:110px;padding-bottom:110px}
+.hero .in{max-width:560px;position:relative;z-index:2}
+.hero .eyebrow{color:var(--gold);letter-spacing:.14em}
+.hero h1{color:#fff;font-size:clamp(36px,4.4vw,56px);font-weight:600;line-height:1.08;margin:20px 0 24px;letter-spacing:-.015em}
+.hero p{font-size:19px;font-weight:300;color:#E2E2E0;max-width:30em;margin:0 0 38px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero .rule{width:64px;height:2px;background:var(--gold);margin-bottom:26px}
+@media(max-width:900px){
+  .hero{min-height:0}
+  .hero .photo{width:100%}
+  .hero .photo::after{background:rgba(48,49,50,.80)}
+}
+/* facts */
+.facts{background:var(--ivory);border-bottom:1px solid var(--line)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.fact{padding:34px 22px;border-left:1px solid var(--line)}
+.fact:first-child{border-left:0;padding-left:0}
+.fact b{display:block;font-size:34px;font-weight:600;color:var(--teal);line-height:1.1}
+.fact span{font-size:15px;color:var(--mute)}
+
+section{padding:104px 0}
+.head{max-width:44em;margin-bottom:56px}
+.head .eyebrow{display:block;margin-bottom:14px}
+.head p{color:var(--mute);margin:18px 0 0;font-size:18px}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);padding:36px 32px}
+.card .n{font-size:14px;font-weight:600;color:var(--gold-d);letter-spacing:.1em}
+.card h3{margin:14px 0 14px}
+.card p{margin:0 0 14px;color:var(--mute);font-size:16px}
+.card ul{margin:0;padding:0;list-style:none}
+.card li{padding:10px 0;border-top:1px solid var(--line);font-size:15px;color:var(--ink)}
+.card li b{font-weight:600;color:var(--teal)}
+
+/* approach */
+.approach{background:var(--teal);color:#DCE6E8}
+.approach h2{color:#fff}
+.approach .eyebrow{color:var(--gold)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid rgba(255,255,255,.18)}
+.step{padding:30px 28px 0 0}
+.step b{display:block;color:var(--gold);font-weight:600;font-size:15px;letter-spacing:.08em;margin-bottom:10px}
+.step h3{color:#fff;font-size:20px;margin-bottom:10px}
+.step p{margin:0;font-size:15.5px;font-weight:300}
+
+/* projects */
+.proj{display:grid;grid-template-columns:repeat(6,1fr);gap:40px 32px}
+.p{grid-column:span 3;display:flex;flex-direction:column}
+.p.wide{grid-column:span 6;display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+.p.third{grid-column:span 2}
+.p img{width:100%;aspect-ratio:3/2;object-fit:cover;background:var(--ivory)}
+.p.wide img{aspect-ratio:16/9}
+.p .meta{margin:20px 0 6px;font-size:13.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-d)}
+.p.wide .meta{margin-top:0}
+.p h3{margin-bottom:10px}
+.p p{margin:0;color:var(--mute);font-size:16px}
+.p.wide h3{font-size:30px}
+.p.wide p{font-size:17px}
+.res{display:flex;gap:28px;margin-top:22px;flex-wrap:wrap}
+.res div b{display:block;font-size:28px;font-weight:600;color:var(--teal);line-height:1.1}
+.res div span{font-size:14px;color:var(--mute)}
+
+/* earlier */
+.earlier{background:var(--ivory)}
+.list{display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px}
+.item{display:block;padding:18px 0;border-top:1px solid var(--line)}
+.item b{font-weight:500;color:var(--teal)}
+.item span{display:block;font-size:15px;color:var(--mute)}
+.item i{font-style:normal;font-size:14px;color:var(--mute);white-space:nowrap}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:start}
+.about p{margin:0 0 18px}
+.story p{margin:0 0 18px;font-size:17px;color:var(--ink)}
+.story{border-top:3px solid var(--gold);padding-top:28px}
+.about .lead{font-size:21px;font-weight:300;color:var(--teal);line-height:1.5}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:120px 1fr;gap:18px;padding:16px 0;border-top:1px solid var(--line);font-size:16px}
+.tl li:last-child{border-bottom:1px solid var(--line)}
+.tl em{font-style:normal;color:var(--gold-d);font-weight:500}
+.tl b{display:block;font-weight:500;color:var(--teal)}
+.tl span{color:var(--mute);font-size:15px}
+
+/* contact */
+.contact{background:var(--teal);color:#DCE6E8;text-align:center}
+.contact h2{color:#fff;max-width:18em;margin:16px auto 18px}
+.contact .eyebrow{color:var(--gold)}
+.contact p{max-width:36em;margin:0 auto 36px;font-weight:300;font-size:18px}
+.contact .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.contact small{display:block;margin-top:28px;color:#A9BEC3;font-size:15px}
+
+footer{background:#062C38;color:#A9BEC3;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:26px;padding-bottom:26px;flex-wrap:wrap}
+footer img{width:28px}
+footer .f{display:flex;align-items:center;gap:12px}
+
+@media(max-width:980px){
+  nav.links{display:none}
+  .about .wrap{grid-template-columns:1fr;gap:48px}
+  .hero::before{background:rgba(6,30,38,.88)}
+  .svc{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr;gap:10px 0}
+  .p,.p.third{grid-column:span 6}
+  .p.wide{grid-template-columns:1fr;gap:0}
+  .p.wide .meta{margin-top:20px}
+  .list{grid-template-columns:1fr}
+  .facts .wrap{grid-template-columns:1fr 1fr}
+  .fact:nth-child(3){border-left:0;padding-left:0}
+}
+@media(max-width:560px){
+  .wrap{padding:0 20px}
+  section{padding:72px 0}
+  .hero .wrap{padding-top:80px;padding-bottom:88px}
+  .bar .btn{display:none}
+  .steps{grid-template-columns:1fr}
+  .fact{padding:24px 14px}
+  .fact b{font-size:28px}
+  .tl li{grid-template-columns:1fr;gap:4px}
+  .item{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header class="bar"><div class="wrap">
+  <a class="brand" href="#top"><img src="logo.png" alt="Awad Advisory logo"><span>Awad Advisory</span></a>
+  <nav class="links">
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn" href="mailto:ahmed.awad@awad-advisory.com">Get in touch</a>
+</div></header>
+
+<main id="top">
+
+<section class="hero" style="padding:0"><div class="photo" role="img" aria-label="Concrete spiral staircase"></div><div class="wrap"><div class="in">
+    <div class="rule"></div>
+    <span class="eyebrow">Independent · Owner side only</span>
+    <h1>Owner's Representation and Project Health Checks</h1>
+    <p>Independent advice for developers, family offices and private owners, from design to handover. Based in Dubai. We work for the owner only.</p>
+    <div class="cta">
+      <a class="btn btn-gold" href="mailto:ahmed.awad@awad-advisory.com">Discuss a project</a>
+      <a class="btn btn-line" href="#projects">See selected projects</a>
+    </div>
+  </div></div></section>
+
+<div class="facts"><div class="wrap">
+  <div class="fact"><b>30 years</b><span>in development and construction</span></div>
+  <div class="fact"><b>AED 2.5bn</b><span>largest single project, nine towers</span></div>
+  <div class="fact"><b>4 cities</b><span>New York, Dubai, Abu Dhabi, Bahrain</span></div>
+  <div class="fact"><b>Owner side</b><span>only, no contractor or supplier ties</span></div>
+</div></div>
+
+<section id="services"><div class="wrap">
+  <div class="head">
+    <span class="eyebrow">Services</span>
+    <h2>Three ways we work for owners</h2>
+    <p>Each engagement is scoped to the project and priced per project.</p>
+  </div>
+  <div class="svc">
+    <div class="card">
+      <span class="n">01</span>
+      <h3>Owner's representation</h3>
+      <p>We act as the owner's single point of control, from design through construction to handover.</p>
+      <ul>
+        <li>Consultant and contractor selection</li>
+        <li>Approvals, design reviews and variations</li>
+        <li>Cost, programme and quality control</li>
+        <li>Full-time or part-time, on a fixed monthly retainer</li>
+      </ul>
+    </div>
+    <div class="card">
+      <span class="n">02</span>
+      <h3>Project health checks</h3>
+      <p>An independent review of where a late or over-budget project really stands, and what it takes to bring it back on track.</p>
+      <ul>
+        <li><b>Quick Check:</b> up to one week, two site visits, a clear written view</li>
+        <li><b>Full Health Check:</b> three to four weeks, with interviews and a cost review</li>
+        <li>A recovery plan the owner can act on</li>
+      </ul>
+    </div>
+    <div class="card">
+      <span class="n">03</span>
+      <h3>Project management and cost control</h3>
+      <p>Hands-on management of delivery, cost and contracts for owners who want a senior team on their side.</p>
+      <ul>
+        <li>Budgets, cost plans and cash flow</li>
+        <li>Tendering and contract administration</li>
+        <li>Monthly reporting checked against site</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="approach"><div class="wrap">
+  <div class="head">
+    <span class="eyebrow">How a health check works</span>
+    <h2>A clear view in days, not months</h2>
+  </div>
+  <div class="steps">
+    <div class="step"><b>01</b><h3>Listen</h3><p>We meet the owner, agree the questions that matter and collect the contracts, programme and reports.</p></div>
+    <div class="step"><b>02</b><h3>See the site</h3><p>We compare what the reports say with what is built, and talk to the main contractor and consultants.</p></div>
+    <div class="step"><b>03</b><h3>Find the causes</h3><p>Programme, cost, design coordination, procurement and team: where the time and money are really going.</p></div>
+    <div class="step"><b>04</b><h3>Recommend</h3><p>A written report with priorities, owners and dates, presented to the owner in person.</p></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <div class="head">
+    <span class="eyebrow">Selected projects</span>
+    <h2>Delivered on the owner's side</h2>
+  </div>
+  <div class="proj">
+    <article class="p wide">
+      <img src="jlt.jpg" alt="Jumeirah Business Centre Towers at Jumeirah Lake Towers, Dubai">
+      <div>
+        <div class="meta">JLT, Dubai · Al Fajer Properties · AED 2.5bn</div>
+        <h3>Jumeirah Business Centre Towers</h3>
+        <p>Nine office towers stalled at basement level when we took over. We reset the floor cycle, replaced the façade supplier and brought the project home ahead of programme.</p>
+        <div class="res">
+          <div><b>16 → 4</b><span>days per floor</span></div>
+          <div><b>AED 90M+</b><span>saved on one package</span></div>
+          <div><b>22 months</b><span>against a 26-month programme</span></div>
+        </div>
+      </div>
+    </article>
+    <article class="p">
+      <img src="bentley.jpg" alt="Bentley Emirates flagship showroom in Dubai at night">
+      <div class="meta">Dubai · Al Habtoor Motors with Bentley UK · AED 100M</div>
+      <h3>Bentley Emirates Flagship</h3>
+      <p>The world's first standalone Bentley showroom, the largest when it opened. Owner's representative from design to handover, delivered on time and within budget.</p>
+    </article>
+    <article class="p">
+      <img src="rs.jpg" alt="Jumeirah Royal Saray resort in Bahrain at dusk">
+      <div class="meta">Bahrain · Sevens Holding · about 175 keys</div>
+      <h3>Jumeirah Royal Saray Resort</h3>
+      <p>Owner's representative and project manager for a luxury beach resort, from design through construction to fit-out, built to the operator's five-star standards.</p>
+    </article>
+    <article class="p">
+      <img src="drc.jpg" alt="Aerial view of the Dubai Refreshments bottling plant">
+      <div class="meta">Dubai Investments Park · Dubai Refreshments (Pepsi) · AED 600M</div>
+      <h3>Dubai Refreshments Bottling Plant</h3>
+      <p>A fast-track, highly automated plant on a 1.5 million sq ft site. Project management and cost control from design through construction; LEED certified.</p>
+    </article>
+    <article class="p">
+      <img src="mirdif.jpg" alt="Courtyard and residential buildings at Mirdif Hills, Dubai">
+      <div class="meta">Mirdif, Dubai · Dubai Investments · AED 1.5bn</div>
+      <h3>Mirdif Hills</h3>
+      <p>Owner's representative for a mixed-use community of about one million sq ft: apartments, a hotel, serviced apartments and retail.</p>
+    </article>
+  </div>
+</div></section>
+
+<section class="earlier"><div class="wrap">
+  <div class="head">
+    <span class="eyebrow">Wider experience</span>
+    <h2>Earlier roles and projects</h2>
+  </div>
+  <div class="list">
+    <div class="item"><div><b>Aston Martin Flagship</b><span>Etihad Towers, Abu Dhabi</span></div></div>
+    <div class="item"><div><b>Signature Towers by Zaha Hadid</b><span>Business Bay, Dubai Properties · design phase</span></div></div>
+    <div class="item"><div><b>Al Habtoor Motors, Mitsubishi</b><span>Abu Dhabi and Al Ain showrooms</span></div></div>
+    <div class="item"><div><b>Four Seasons Resort, Jumeirah Beach</b><span>Cost consultancy to contract award</span></div></div>
+    <div class="item"><div><b>Mercedes-Benz and AMG Showroom</b><span>Yas Island, Abu Dhabi · design stage</span></div></div>
+    <div class="item"><div><b>Marina Arcade Tower</b><span>Dubai Marina · value engineering, 47 storeys</span></div></div>
+    <div class="item"><div><b>DANZAS Logistics Facilities</b><span>Dubai World Central · air-freight hub, delivered in 13 months</span></div></div>
+    <div class="item"><div><b>The Villas, Dubailand</b><span>18 luxury villas for Green Land Realty · project management and contract administration</span></div></div>
+    <div class="item"><div><b>Flamingo Creek, The Lagoons</b><span>AED 850M · design to construction award</span></div></div>
+    <div class="item"><div><b>Isla Omega, The World</b><span>Villas and five-star hotel, design and enabling works</span></div></div>
+    <div class="item"><div><b>30 Hudson, Goldman Sachs Tower</b><span>Turner Construction · MEP commissioning and handover</span></div></div>
+    <div class="item"><div><b>The Solaire, Battery Park City</b><span>First green residential tower in the US · Turner Award of Excellence 2004</span></div></div>
+    <div class="item"><div><b>222 East 41st Street, Midtown Manhattan</b><span>Turner Construction · MEP manager, 25-storey office tower</span></div></div>
+    <div class="item"><div><b>Chrysler East Tower, Midtown Manhattan</b><span>Turner Construction · project engineer, tower attached to the Chrysler Building</span></div></div>
+    <div class="item"><div><b>Delta Air Lines Terminal, JFK Airport</b><span>Turner Construction · Chief Purchasing Agent, contractor and subcontractor procurement</span></div></div>
+    <div class="item"><div><b>The Ritz-Carlton, Jumeirah Beach</b><span>Almulla Construction · completion and handover</span></div></div>
+  </div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap">
+  <div>
+    <span class="eyebrow">About</span>
+    <h2 style="margin:14px 0 26px">Ahmed Khalil Awad</h2>
+    <p class="lead">Founder and Principal Advisor of Awad Advisory. A civil engineer with thirty years in development and construction, on the contractor's side, the developer's side and, for most of that time, the owner's side.</p>
+  </div>
+  <div class="story">
+    <p>Ahmed began his career in 1997 as a site project engineer in Dubai, after graduating in civil engineering from City University, London. In New York, with Turner Construction, he moved from project engineer to MEP project manager on major Manhattan towers, including the Goldman Sachs headquarters at 30 Hudson, and then into the office as Chief Purchasing Agent, buying the subcontract packages for projects such as the Delta terminal at JFK and Memorial Sloan Kettering Hospital.</p>
+    <p>Back in Dubai he became Project Director at Dubai Properties, leading Signature Towers by Zaha Hadid. He then founded PMG Project Management Group and led it as CEO, representing owners on office towers, resorts, luxury car flagships, residential communities and industrial plants.</p>
+    <p>In 2026 he founded Awad Advisory, so that owners can have that same senior, independent judgement working for them alone.</p>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <span class="eyebrow">Contact</span>
+  <h2>Have a project that needs an owner's view?</h2>
+  <p>Tell us where the project stands and what worries you about it. A short email is enough to start.</p>
+  <div class="cta">
+    <a class="btn btn-gold" href="mailto:ahmed.awad@awad-advisory.com">ahmed.awad@awad-advisory.com</a>
+    <a class="btn btn-line" href="https://ae.linkedin.com/in/ahmed-khalil-awad-6622b130" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+  <small>Based in Dubai, UAE</small>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <div class="f"><img src="logo_white.png" alt=""><span>© 2026 Awad Advisory</span></div>
+  <span>Owner's representation · Project health checks</span>
+</div></footer>
+
+</body>
+</html>
