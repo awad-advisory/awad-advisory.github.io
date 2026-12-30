@@ -43,7 +43,7 @@ nav{display:flex;gap:30px;font-size:16px}nav a{text-decoration:none;padding:10px
 @media(max-width:820px){nav{display:none}}
 .hero{position:relative;background:var(--navy);color:#fff;padding:0;overflow:hidden}
 .hero i{position:absolute;inset:0 0 0 35%;background:linear-gradient(90deg,#12233F 0%,rgba(18,35,63,.66) 9%,rgba(18,35,63,.46) 30%,rgba(18,35,63,.28) 100%),url(stair.jpg) center 58%/cover}
-.hero .w{position:relative;min-height:min(66vh,600px);display:flex;flex-direction:column;justify-content:flex-end;padding-top:120px;padding-bottom:72px}
+.hero .w{position:relative;min-height:calc(100vh - 67px);min-height:calc(100svh - 67px);display:flex;flex-direction:column;justify-content:flex-end;padding-top:120px;padding-bottom:72px}
 .hero h1{font-size:clamp(28px,3.1vw,42px);line-height:1.18;letter-spacing:-.005em}
 .hero p{margin-top:18px;max-width:23em;font-size:clamp(17px,1.35vw,18.5px);line-height:1.5;color:#D5DEEA}
 @media(max-width:820px){.hero i{inset:0;background:linear-gradient(rgba(18,35,63,.72),rgba(18,35,63,.86)),url(stair.jpg) center/cover}.hero .w{padding-bottom:64px}}
@@ -91,11 +91,11 @@ nav{display:flex;gap:30px;font-size:16px}nav a{text-decoration:none;padding:10px
 @media(max-width:600px){.m{grid-template-columns:1fr;gap:18px}.m .cl{grid-column:1;margin-top:-6px}}
 </style>
 <section id="projects"><div class="w g"><h2 class="lab">Selected projects</h2><div>
-      <article class="m"><img src="jlt.jpg" alt="Jumeirah Business Centre Towers, Jumeirah Lake Towers, Dubai" loading="lazy"><div><h3>Jumeirah Business Centre Towers</h3><p class="pl">Jumeirah Lake Towers, Dubai</p><p>Nine office towers, stalled at basement level when we were appointed. Completed in 22 months against a programme of 26.</p></div><p class="cl">Al Fajer Properties</p></article>
-      <article class="m"><img src="rs.jpg" alt="Jumeirah Royal Saray Resort, Bahrain" loading="lazy"><div><h3>Jumeirah Royal Saray Resort</h3><p class="pl">Bahrain</p><p>A beach resort of about 175 keys. We represented the owner through construction and the initial fit-out stages.</p></div><p class="cl">Sevens Holding</p></article>
-      <article class="m"><img src="mirdif.jpg" alt="Mirdif Hills, Mirdif, Dubai" loading="lazy"><div><h3>Mirdif Hills</h3><p class="pl">Mirdif, Dubai</p><p>A mixed-use community of about one million square feet: apartments, a hotel and retail.</p></div><p class="cl">Dubai Investments</p></article>
-      <article class="m"><img src="drc.jpg" alt="Dubai Refreshments Bottling Plant, Dubai Investments Park" loading="lazy"><div><h3>Dubai Refreshments Bottling Plant</h3><p class="pl">Dubai Investments Park</p><p>A highly automated plant on a site of 1.5 million square feet, managed from design through construction.</p></div><p class="cl">Dubai Refreshments<br>(Pepsi)</p></article>
-      <article class="m"><img src="bentley.jpg" alt="Bentley Emirates Flagship, Sheikh Zayed Road, Dubai" loading="lazy"><div><h3>Bentley Emirates Flagship</h3><p class="pl">Sheikh Zayed Road, Dubai</p><p>The first standalone Bentley showroom in the world. Appointed by the owner and endorsed by Bentley UK.</p></div><p class="cl">Al Habtoor Motors</p></article>
+      <article class="m"><img src="jlt.jpg" alt="Jumeirah Business Centre Towers, Jumeirah Lake Towers, Dubai" loading="lazy"><div><h3>Jumeirah Business Centre Towers</h3><p class="pl">Jumeirah Lake Towers, Dubai</p><p class="cl">Al Fajer Properties</p></div><p class="ds">Nine office towers, stalled at basement level when we were appointed. Completed in 22 months against a programme of 26.</p></article>
+      <article class="m"><img src="rs.jpg" alt="Jumeirah Royal Saray Resort, Bahrain" loading="lazy"><div><h3>Jumeirah Royal Saray Resort</h3><p class="pl">Bahrain</p><p class="cl">Sevens Holding</p></div><p class="ds">A beach resort of about 175 keys. We represented the owner through construction and the initial fit-out stages.</p></article>
+      <article class="m"><img src="mirdif.jpg" alt="Mirdif Hills, Mirdif, Dubai" loading="lazy"><div><h3>Mirdif Hills</h3><p class="pl">Mirdif, Dubai</p><p class="cl">Dubai Investments</p></div><p class="ds">A mixed-use community of about one million square feet: apartments, a hotel and retail.</p></article>
+      <article class="m"><img src="drc.jpg" alt="Dubai Refreshments Bottling Plant, Dubai Investments Park" loading="lazy"><div><h3>Dubai Refreshments Bottling Plant</h3><p class="pl">Dubai Investments Park</p><p class="cl">Dubai Refreshments (Pepsi)</p></div><p class="ds">A highly automated plant on a site of 1.5 million square feet, managed from design through construction.</p></article>
+      <article class="m"><img src="bentley.jpg" alt="Bentley Emirates Flagship, Sheikh Zayed Road, Dubai" loading="lazy"><div><h3>Bentley Emirates Flagship</h3><p class="pl">Sheikh Zayed Road, Dubai</p><p class="cl">Al Habtoor Motors</p></div><p class="ds">The first standalone Bentley showroom in the world. Appointed by the owner and endorsed by Bentley UK.</p></article>
 </div></div></section>
 
 <style>
@@ -151,6 +151,28 @@ footer{border-top:1px solid var(--rule);padding:30px 0 40px;font-size:15.5px;col
 <p class="n">Enquiries are received by email and treated in confidence.</p>
 <p class="k"><a class="t" href="https://ae.linkedin.com/in/ahmed-khalil-awad-6622b130" target="_blank" rel="noopener">LinkedIn</a></p>
 </div></div></section>
+<style id="screens">
+/* every section fills one screen; anything taller simply continues */
+:root{--scr:calc(100vh - 67px);--scr:calc(100svh - 67px)}
+html{scroll-padding-top:67px}
+main>section:not(.hero){min-height:var(--scr);display:flex;flex-direction:column;justify-content:center}
+main>section>.w{width:100%}
+#earlier{padding-top:76px}
+.m .pl{margin:2px 0}.m .cl{text-align:left}
+@media(max-width:1000px){.m .cl{grid-column:auto;margin-top:0}}
+@media(max-width:820px) and (min-width:601px){.m .ds{grid-column:2;margin-top:-14px}}
+main>#enquiries{min-height:calc(var(--scr) - 96px)}
+footer{min-height:96px}
+@media(min-width:821px){
+ main>section:not(.hero){padding:clamp(24px,5.5vh,88px) 0}
+ .adv{margin-top:clamp(22px,4.4vh,52px)}.adv article{padding:clamp(13px,2.5vh,26px) 0 clamp(14px,2.7vh,28px)}.adv .end{margin-top:clamp(14px,2.6vh,26px)}
+ .m{--ih:clamp(72px,calc((var(--scr) - 11vh)/5 - 3.6vh),160px);padding:1.7vh 0;gap:34px;align-items:center;grid-template-columns:calc(var(--ih)*1.6) minmax(0,4fr) minmax(0,5fr)}
+ .m img{height:var(--ih);aspect-ratio:auto}
+ html{scroll-snap-type:y proximity}main>section{scroll-snap-align:start}
+}
+@media(min-width:821px) and (max-width:1000px){#projects .g{grid-template-columns:1fr;gap:18px}.m{--ih:clamp(72px,calc((var(--scr) - 11vh - 42px)/5 - 3.6vh),140px)}}
+@media(min-width:821px) and (max-height:760px){.adv article,.big{line-height:1.42}.m p{line-height:1.4}.m h3{line-height:1.2}}
+</style>
 </main>
 <footer><div class="w"><span><img src="logo.png" alt="">Awad Advisory</span><span>Dubai</span></div></footer>
 <script>
